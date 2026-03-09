@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Datos Curiosos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Generador de Datos Curiosos</h1>
+    <p class="subtitle">Escribe un tema y descubre algo interesante</p>
+    
+    <div class="input-group">
+      <input 
+        type="text" 
+        id="topic-input" 
+        placeholder="Ej: elefantes, espacio, océanos..."
+        maxlength="50"
+      >
+      <button id="generate-btn">Generar</button>
+    </div>
+    
+    <div id="fact-output"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
